@@ -12,5 +12,3 @@ Android, NLP/ML, developer tooling, security research, and whatever else I've go
 <sub>*(Yes, I have a favorite font.)*</sub>
 
 [Repositories](https://github.com/cheeseonamonkey?tab=repositories) · [Gists](https://gist.github.com/cheeseonamonkey) · [Kaggle](https://www.kaggle.com/ffatty) · [Hugging Face](https://huggingface.co/ffatty) · [Résumé](#)
-
-![CSS experiment: unnecessarily curious](./cssHack.svg)
