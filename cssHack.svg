@@ -1,21 +1,33 @@
-<svg fill="none" viewBox="0 0 400 400" width="400" height="400" xmlns="http://www.w3.org/2000/svg">
-    <foreignObject width="100%" height="100%">
-        <div xmlns="http://www.w3.org/1999/xhtml">
-            <style>
-            h1 {
-                color: red;
-                animation: mymove 2s infinite;
-            }
-
-            @keyframes mymove {
-                from {
-                    color: red;
-                }
-                to {
-                    color: yellow;
-                }
-            }
-            </style>
-        </div>
-    </foreignObject>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="104" viewBox="0 0 720 104" role="img" aria-label="CSS experiment: unnecessarily curious">
+  <style>
+    .orbit { transform-origin: 50px 52px; animation: spin 8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .orbit { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="718" height="102" rx="12" fill="#171322" stroke="#514360"/>
+  <circle cx="50" cy="52" r="22" fill="none" stroke="#66517f" stroke-dasharray="2 5"/>
+  <g class="orbit">
+    <circle cx="50" cy="30" r="4" fill="#ffae72"/>
+    <circle cx="50" cy="74" r="3" fill="#bd9af4"/>
+  </g>
+  <circle cx="50" cy="52" r="8" fill="#bd9af4"/>
+  <text x="85" y="48" fill="#f2edf9" font-family="monospace" font-size="14">cssHack.svg</text>
+  <text x="85" y="67" fill="#b6a8c7" font-family="monospace" font-size="10">SVG / CSS</text>
+  <text x="240" y="58" fill="#b6a8c7" font-family="monospace" font-size="14">unnecessarily curious.</text>
+  <foreignObject x="220" y="8" width="492" height="88">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="panel">
+      <style>
+        .panel { --accent: #ffb17d; box-sizing: border-box; height: 100%; padding: 16px 20px; border-radius: 8px; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 16px; color: #f2edf9; font: 14px system-ui, sans-serif; background: linear-gradient(115deg,#241b35,#403052,#2a203a,#241b35); background-size: 300% 100%; animation: drift 9s ease infinite alternate; }
+        .label { display: block; color: var(--accent); font: 10px monospace; letter-spacing: 2px; margin-bottom: 6px; }
+        .headline { font-size: 21px; font-weight: 700; letter-spacing: -.6px; }
+        .meter { display: flex; align-items: center; gap: 4px; height: 36px; }
+        .meter i { display: block; width: 5px; height: 32px; border-radius: 3px; background: var(--accent); animation: wave 1.8s ease-in-out infinite alternate; animation-delay: calc(var(--i) * -160ms); }
+        @keyframes drift { to { background-position: 100% 50%; } }
+        @keyframes wave { from { transform: scaleY(.2); opacity: .55; } to { transform: scaleY(1); opacity: 1; } }
+        @media (prefers-reduced-motion: reduce) { .panel, .meter i { animation: none; } }
+      </style>
+      <div><span class="label">CSS / XHTML</span><span class="headline">unnecessarily curious.</span></div>
+      <div class="meter"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
+    </div>
+  </foreignObject>
 </svg>
