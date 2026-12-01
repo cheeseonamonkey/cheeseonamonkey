@@ -11,7 +11,7 @@ Favorite:
 - font: [Rubik](https://fonts.google.com/specimen/Rubik).
 - web stack: Tailwind + React + Vite.
 
-<sub>*(Yes, I have a favorite font.)*</sub>
+<sub>*(Yes, I have a favorite font. don't you?)*</sub>
 
 [Repositories](https://github.com/cheeseonamonkey?tab=repositories) · [Gists](https://gist.github.com/cheeseonamonkey) · [Kaggle](https://www.kaggle.com/ffatty) · [Hugging Face](https://huggingface.co/ffatty) · [Résumé](#)
 
