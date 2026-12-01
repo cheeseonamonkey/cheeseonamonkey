@@ -34,7 +34,7 @@ I am also passionate about music, chess, and running - even if I am only even re
 <sub>*(Yes, I have a favorite font. don't you?)*</sub>
 
 
-<br/>
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/phases.dark.svg" />
