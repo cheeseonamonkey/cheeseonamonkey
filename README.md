@@ -10,6 +10,18 @@ I am also passionate about music, chess, and running - even if I am only even re
 #### **UX philosophy:**
 *Minimal surface. Maximal power. User sovereignty.*
 
+
+
+
+## **`whoami`:**
+- I burn around 1.5 billion tokens per week.
+- Adamantly exclusively boot my own highly-opinionated Linux distro *([FML](#))* that rips out the entire DE in leui of a persistent terminal backdrop.
+- I [automated](#) abstracted data piping for *every* Wikipedia language *(~220)*, through:<br/>
+  initial ingestion -> pre-processing -> feature engineering -> training -> evaluation -> calibration -> iterative experimentation -> publishing ×3
+- I'll typically log at least 100,000 steps per week. 
+- Once I did some absurdly rigorous *(pre-AI)* statistical analysis on my cat's favorite foods - after dutifully collecting 6+ months of data. 
+
+
 #### **My favorite:**
 - language: Kotlin. *(learning to really love Nim)*
 - agent harness: oh-my-pi *(after extensive [cuts](https://neuraltrust.ai/blog/pi-vs-omp))*
@@ -21,15 +33,6 @@ I am also passionate about music, chess, and running - even if I am only even re
 
 <sub>*(Yes, I have a favorite font. don't you?)*</sub>
 
-
-
-#### **`whoami`:**
-- I burn around 1.5 billion tokens per week.
-- Adamantly exclusively boot my own highly-opinionated Linux distro *([FML](#))* that rips out the entire DE in leui of a persistent terminal backdrop.
-- I [automated](#) abstracted data piping for *every* Wikipedia language *(~220)*, through:<br/>
-  initial ingestion -> pre-processing -> feature engineering -> training -> evaluation -> calibration -> iterative experimentation -> publishing ×3
-- I'll typically log at least 100,000 steps per week. 
-- Once I did some absurdly rigorous *(pre-AI)* statistical analysis on my cat's favorite foods - after dutifully collecting 6+ months of data. 
 
 <br/>
 
