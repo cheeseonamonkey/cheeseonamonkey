@@ -21,10 +21,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Render cards
-        uses: seijikohara/profile-cards-action@2ed855add28ddf605913673c5852fe3d647aab80 # v1
+        uses: cheeseonamonkey/profile-cards-action@feat/eras-timeline
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          cards: lifetime,languages
+          cards: lifetime,languages,topics,eras
           output-dir: assets/profile
           themes: light,dark
           palette: purple
