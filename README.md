@@ -31,7 +31,7 @@ I am also passionate about music, chess, and running.
 - I [automated](#) abstracted data piping for *every* Wikipedia language *(~220)*, through:
  initial ingestion -> pre-processing -> feature engineering -> training -> evaluation -> calibration -> iterative experimentation -> publishing ×3
 
-
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/phases.dark.svg" />
