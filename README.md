@@ -16,21 +16,6 @@ Android, NLP/ML, developer tooling, security research, and whatever else I've go
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/lifetime.dark.svg" />
-  <img alt="Lifetime contribution history" src="./assets/profile/lifetime.light.svg" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/languages.dark.svg" />
-  <img alt="Languages across public repositories" src="./assets/profile/languages.light.svg" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/topics.dark.svg" />
-  <img alt="Topics mined from repository topics, names and descriptions" src="./assets/profile/topics.light.svg" width="100%" />
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/eras.dark.svg" />
   <img alt="Lifetime eras, segmented by domain" src="./assets/profile/eras.light.svg" width="100%" />
 </picture>

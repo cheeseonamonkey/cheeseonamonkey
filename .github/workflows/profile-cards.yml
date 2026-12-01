@@ -24,31 +24,12 @@ jobs:
         uses: cheeseonamonkey/profile-cards-action@feat/eras-timeline
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          cards: lifetime,languages,topics,eras
+          cards: eras
           output-dir: assets/profile
           themes: light,dark
           palette: purple
           font: Rubik
           commit: false
-      - name: Soften card surfaces
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          import re
-          import xml.etree.ElementTree as ET
-
-          for card in ('lifetime', 'languages'):
-              for theme in ('light', 'dark'):
-                  path = Path(f'assets/profile/{card}.{theme}.svg')
-                  svg = path.read_text()
-                  pattern = r'(<rect x="0\.5" y="0\.5" width="845"[^>]*\bstroke="[^"]+")(\s*/>)'
-                  svg, count = re.subn(pattern, r'\1 fill-opacity="0.15" stroke-opacity="0.25"\2', svg, count=1)
-                  if count != 1:
-                      raise ValueError(f'Unexpected card frame in {path}')
-                  svg = svg.replace('fill="url(#glow)"/>', 'fill="url(#glow)" opacity="0.35"/>', 1)
-                  ET.fromstring(svg)
-                  path.write_text(svg)
-          PY
       - name: Publish cards
         run: |
           git config user.name 'github-actions[bot]'
