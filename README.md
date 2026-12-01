@@ -16,6 +16,6 @@ Android, NLP/ML, developer tooling, security research, and whatever else I've go
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/eras.dark.svg" />
-  <img alt="Lifetime eras, segmented by domain" src="./assets/profile/eras.light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/phases.dark.svg" />
+  <img alt="Lifetime phases, segmented by domain" src="./assets/profile/phases.light.svg" width="100%" />
 </picture>
