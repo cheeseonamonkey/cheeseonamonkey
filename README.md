@@ -5,7 +5,7 @@ compulsively.
 
 Android, front end, back end, Linux, machine learning, developer tooling, agent infrastructure, security research, music & poetry, and whatever else I've broken, am tinkering with, or have become unnecessarily curious about lately.
 
-I am also passionate about music, chess, and running. 
+I am also passionate about music, chess, and running - even if I am only even remotely good at one of the three. 
 
 #### **UX philosophy:**
 *Minimal surface. Maximal power. User sovereignty.*
