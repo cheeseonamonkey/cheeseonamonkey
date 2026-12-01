@@ -24,7 +24,7 @@ I am also passionate about music, chess, and running - even if I am only even re
 
 #### **My favorite:**
 - language: Kotlin. *(learning to really love Nim)*
-- agent harness: oh-my-pi *(after extensive [cuts](https://neuraltrust.ai/blog/pi-vs-omp))*
+- agent harness: oh-my-pi *(after extensive [cuts](https://neuraltrust.ai/blog/pi-vs-omp) to make it more like Pi)*
 - font: [Rubik](https://fonts.google.com/specimen/Rubik).
 - web stack: Tailwind + React + Vite.
 - terminal: WezTerm
