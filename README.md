@@ -1,26 +1,37 @@
 # Hello!
 
 I write code. Sometimes even on purpose. Always 
-compulsively. 
+compulsively.
 
-Android, front end, back end, tinkering, NLP/ML, developer tooling, agent infrastructure, security research, and whatever else I've gotten unnecessarily curious about lately.
+Android, front end, back end, Linux, machine learning, developer tooling, agent infrastructure, security research, music & poetry, and whatever else I've broken, am tinkering with, or have become unnecessarily curious about lately.
 
-Favorite:
+I am also passionate about music, chess, and running. 
+
+### UX philosophy:
+*Minimal surface. Maximal power. User sovereignty.*
+
+### My favorite:
 - language: Kotlin. *(learning to really love Nim)*
 - agent harness: oh-my-pi *(after extensive [cuts](https://neuraltrust.ai/blog/pi-vs-omp))*
 - font: [Rubik](https://fonts.google.com/specimen/Rubik).
 - web stack: Tailwind + React + Vite.
+- terminal: WezTerm
+- editor: nvim
+- HTTP status code: 204 (No context)
+
 <sub>*(Yes, I have a favorite font. don't you?)*</sub>
 
-Trivia:
-- I burn around 1.5 billion tokens per week.
-- I exclusively boot my own opinionated Linux distro called [FML](#) where the terminal *is* the desktop/wallpaper/DE.
-- I (automated)[#] abstracted data piping for *every* Wikipedia language *(~220)*, through:
- initial ingestion -> pre-processing -> feature engineering -> training -> evaluation -> calibration -> iterative experimentation -> publishing ×3
-
-[Repositories](https://github.com/cheeseonamonkey?tab=repositories) · [Gists](https://gist.github.com/cheeseonamonkey) · [Kaggle](https://www.kaggle.com/ffatty) · [Hugging Face](https://huggingface.co/ffatty) · [Résumé](#)
 
 ---
+
+
+### `whoami`:
+- I burn around 1.5 billion tokens per week.
+- I exclusively boot my own highly-opinionated Linux distro *([FML](#)* that rips out the entire DE in leui of a persistent terminal backdrop.
+- I [automated](#) abstracted data piping for *every* Wikipedia language *(~220)*, through:
+ initial ingestion -> pre-processing -> feature engineering -> training -> evaluation -> calibration -> iterative experimentation -> publishing ×3
+
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/phases.dark.svg" />
