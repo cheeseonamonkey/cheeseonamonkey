@@ -22,10 +22,8 @@ I am also passionate about music, chess, and running.
 <sub>*(Yes, I have a favorite font. don't you?)*</sub>
 
 
----
 
-
-### **`whoami`:**
+#### **`whoami`:**
 - I burn around 1.5 billion tokens per week.
 - I exclusively boot my own highly-opinionated Linux distro *([FML](#))* that rips out the entire DE in leui of a persistent terminal backdrop.
 - I [automated](#) abstracted data piping for *every* Wikipedia language *(~220)*, through:<br/>
