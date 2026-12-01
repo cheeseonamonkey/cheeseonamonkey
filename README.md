@@ -7,10 +7,10 @@ Android, front end, back end, Linux, machine learning, developer tooling, agent 
 
 I am also passionate about music, chess, and running. 
 
-**UX philosophy:**
+#### **UX philosophy:**
 *Minimal surface. Maximal power. User sovereignty.*
 
-**My favorite:**
+#### **My favorite:**
 - language: Kotlin. *(learning to really love Nim)*
 - agent harness: oh-my-pi *(after extensive [cuts](https://neuraltrust.ai/blog/pi-vs-omp))*
 - font: [Rubik](https://fonts.google.com/specimen/Rubik).
@@ -25,7 +25,7 @@ I am also passionate about music, chess, and running.
 ---
 
 
-**`whoami`:**
+### **`whoami`:**
 - I burn around 1.5 billion tokens per week.
 - I exclusively boot my own highly-opinionated Linux distro *([FML](#)* that rips out the entire DE in leui of a persistent terminal backdrop.
 - I [automated](#) abstracted data piping for *every* Wikipedia language *(~220)*, through:
