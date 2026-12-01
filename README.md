@@ -15,9 +15,9 @@ I am also passionate about music, chess, and running - even if I am only even re
 
 ## **`whoami`:**
 - I burn 1–1½ *billion* tokens per week.
-- Exclusively & adamantly boot my own highly-opinionated Linux distro *([FML](#))* that rips out the entire DE/desktop/UO in leui of a persistent terminal backdrop.
+- Exclusively & adamantly boot my own highly-opinionated Linux distro *([FML](#))* that rips out the entire concept of a desktop / DE UI in leui of a persistent terminal backdrop.
 - I [automated](#) abstracted data piping for *every* Wikipedia language *(~220)*, through:<br/>
-  initial ingestion -> pre-processing -> feature engineering -> training -> evaluation -> calibration -> iterative experimentation -> publishing ×3
+  initial ingestion -> pre-processing -> feature engineering -> training -> evaluation -> calibration -> iterative experimentation -> publishing ×3 
 - I'll typically log at least 100,000 steps per week. 
 - Once I did some absurdly rigorous *(pre-AI)* statistical analysis on my cat's favorite foods - after dutifully collecting 6+ months of data. 
 
