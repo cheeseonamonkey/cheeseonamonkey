@@ -19,13 +19,17 @@ I am also passionate about music, chess, and running - even if I am only even re
 - Statistically I am taller than 98% of anyone reading this. 
 - I [automated](#) abstracted data piping for *every* Wikipedia language *(~220)*, through:<br/>
   initial ingestion -> pre-processing -> feature engineering -> training -> evaluation -> calibration -> iterative experimentation -> publishing ×3 
-- I'll typically [log](#) 100,000 or more steps per week.
 - Once I did an absurdly rigorous *(pre-transformer)* statistical [analysis](#) on my cat's favorite foods - after dutifully collecting 6+ months of data *(she loves gravy, btw)*. 
+- I'll typically [log](#) 100,000 or more steps per week.
+- For years, I've quietly [amended](#) the MIT License in my projects to include a clause forfeiting the eternal souls of anyone who fails to credit me an attribution. 😅 
+
+
+
 
 
 #### **My favorite:**
 - language: Kotlin. *(learning to love Nim)*
-- agent harness: oh-my-pi *(after extensive [cuts](https://neuraltrust.ai/blog/pi-vs-omp) to make it more like Pi)*
+- agent harness: oh-my-pi *(after extensive [cuts](https://neuraltrust.ai/blog/pi-vs-omp) to make it back into Pi)*
 - font: [Rubik](https://fonts.google.com/specimen/Rubik).
 - web stack: Tailwind + React + Vite.
 - terminal: WezTerm
