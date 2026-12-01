@@ -5,9 +5,11 @@ compulsively.
 
 Android, NLP/ML, developer tooling, security research, and whatever else I've gotten unnecessarily curious about lately.
 
-- Favorite language: Kotlin.
-- Favorite font: [Rubik](https://fonts.google.com/specimen/Rubik).
-- Favorite web stack: Tailwind + React + Vite.
+Favorite:
+- language: Kotlin.
+- agent harness: oh-my-pi *(after extensive [cuts](https://neuraltrust.ai/blog/pi-vs-omp))*
+- font: [Rubik](https://fonts.google.com/specimen/Rubik).
+- web stack: Tailwind + React + Vite.
 
 <sub>*(Yes, I have a favorite font.)*</sub>
 
