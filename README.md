@@ -29,8 +29,9 @@ I am also passionate about music, chess, and running - even if I am only even re
 - web stack: Tailwind + React + Vite.
 - terminal: WezTerm
 - editor: nvim
-- HTTP status code: 204 (No context)<br/>
-<sup>*(yes I have a favorite font. don't you?)*</sup>
+- HTTP status code: 204 (No context)
+
+<sub>*(yes I have a favorite font. don't you?)*</sub>
 
 
 <br/><br/>
