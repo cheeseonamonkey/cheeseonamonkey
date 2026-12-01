@@ -23,7 +23,7 @@ I am also passionate about music, chess, and running - even if I am only even re
 - I'll typically [log](#) 100,000 or more steps per week.
 - For years, I've quietly [amended](#) the MIT License in my projects to include a clause forfeiting the eternal souls of anyone who fails to credit me an attribution. 😅 
 
-
+I assure you, it gets worse.
 
 
 
