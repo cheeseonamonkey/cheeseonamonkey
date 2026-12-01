@@ -5,7 +5,7 @@ compulsively.
 
 Android, front end, back end, Linux, machine learning, developer tooling, agent infrastructure, security research, music & poetry, and whatever else I've broken, am tinkering with, or have become unnecessarily curious about lately.
 
-I am also passionate about music, chess, and running - even if I am only even remotely good at one of the three. 
+I am also passionate about music, chess, and running - even if I am only even remotely good at one of the three.
 
 #### **UX philosophy:**
 *Minimal surface. Maximal power. User sovereignty.*
@@ -15,15 +15,16 @@ I am also passionate about music, chess, and running - even if I am only even re
 
 ## **`whoami`:**
 - I burn 1–1½ *billion* tokens per week.
-- Exclusively & adamantly boot my own highly-opinionated Linux distro *([FML](#))* that rips out the entire concept of a desktop / DE UI in leui of a persistent terminal backdrop.
+- Exclusively and adamantly boot my own highly-opinionated Linux distro *([FML](#))* that rips out the entire concept of a desktop and DE UI in leui of a persistent terminal backdrop.
+- Statistically I am taller than 98% of anyone reading this. 
 - I [automated](#) abstracted data piping for *every* Wikipedia language *(~220)*, through:<br/>
   initial ingestion -> pre-processing -> feature engineering -> training -> evaluation -> calibration -> iterative experimentation -> publishing ×3 
-- I'll typically log at least 100,000 steps per week. 
-- Once I did some absurdly rigorous *(pre-AI)* statistical analysis on my cat's favorite foods - after dutifully collecting 6+ months of data. 
+- I'll typically [log](#) 100,000 or more steps per week.
+- Once I did an absurdly rigorous *(pre-transformer)* statistical [analysis](#) on my cat's favorite foods - after dutifully collecting 6+ months of data *(she loves gravy, btw)*. 
 
 
 #### **My favorite:**
-- language: Kotlin. *(learning to really love Nim)*
+- language: Kotlin. *(learning to love Nim)*
 - agent harness: oh-my-pi *(after extensive [cuts](https://neuraltrust.ai/blog/pi-vs-omp) to make it more like Pi)*
 - font: [Rubik](https://fonts.google.com/specimen/Rubik).
 - web stack: Tailwind + React + Vite.
