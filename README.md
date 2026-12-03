@@ -15,15 +15,17 @@ I am also passionate about music, chess, and running - even if I am only even re
 
 ## **`whoami`:**
 - I burn 1–1½ *billion* tokens per week.
-- Exclusively and adamantly boot my own highly-opinionated Linux distro *([FML](#))* that rips out the entire concept of a desktop and DE UI in leui of a persistent terminal backdrop.
+- Exclusively and adamantly boot my own highly-opinionated Linux distro *([FML](https://github.com/cheeseonamonkey/fucking-minimal-linux))* that rips out the entire concept of a desktop and DE UI in leui of a persistent terminal backdrop.
 - Statistically I am taller than 98% of anyone reading this. 
-- I [automated](#) abstracted data piping for *every* Wikipedia language *(~220)*, through:<br/>
+- I [automated](https://github.com/cheeseonamonkey/PlainTextWikipedia) abstracted data piping for *every* Wikipedia language *(~220)*, through:<br/>
   initial ingestion -> pre-processing -> feature engineering -> training -> evaluation -> calibration -> iterative experimentation -> publishing ×3 
 - Once I did an absurdly rigorous *(pre-transformer)* statistical [analysis](#) on my cat's favorite foods - after dutifully collecting 6+ months of data *(she loves gravy, btw)*. 
 - I'll typically [log](#) 100,000 or more steps per week.
 - For years, I've quietly [amended](#) the MIT License in my projects to include a clause forfeiting the eternal souls of anyone who fails to credit me an attribution. 😅 
 
 I assure you, it gets worse.
+
+**Elsewhere:** [Kaggle](https://www.kaggle.com/ffatty) · [Hugging Face](https://huggingface.co/ffatty) · [Zenodo](https://zenodo.org/search?q=cheeseonamonkey) · [Reddit](https://www.reddit.com/user/ffatty) · [ORCID 0009-0005-9369-1297](https://orcid.org/0009-0005-9369-1297)
 
 
 
