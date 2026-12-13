@@ -1,3 +1,7 @@
+  <a href="https://cheeseonamonkey.github.io">
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=cheeseonamonkey.cheeseonamonkey" align="right"/>
+  </a>
+
 # Hello!
 
 I write code. Sometimes even on purpose. Always 
