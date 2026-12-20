@@ -51,3 +51,5 @@ I assure you, it gets worse.
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/phases.dark.svg" />
   <img alt="Lifetime phases, segmented by domain" src="./assets/profile/phases.light.svg" width="100%" />
 </picture>
+
+<img src="https://cheeseonamonkey.goatcounter.com/count?p=/readme/cheeseonamonkey" alt="">
